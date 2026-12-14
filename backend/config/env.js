@@ -8,7 +8,7 @@ export const env = {
     .split(',')
     .map((origin) => origin.trim().replace(/\/$/, '')),
   geminiKey: clean(process.env.GEMINI_API_KEY),
-  geminiModel: clean(process.env.GEMINI_MODEL) || 'gemini-3.8-flash',
+  geminiModel: clean(process.env.GEMINI_MODEL) || 'gemini-flash-lite-latest',
   tavilyKey: clean(process.env.TAVILY_API_KEY),
   mongoUri: clean(process.env.MONGODB_URI),
   isVercel: Boolean(process.env.VERCEL),
